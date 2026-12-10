@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="Motopartes Los Enanos: una nueva portada para descubrir repuestos y accesorios de motocicleta. Vista previa conceptual.">
+  <title>Motopartes Los Enanos · Portada conceptual</title>
+  <link rel="preload" as="image" href="assets/garage-neon.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="preview-note" role="note">
+    <span class="preview-pulse" aria-hidden="true"></span>
+    VISTA PREVIA <span class="preview-detail">Artículos de prueba · Sin inventario ni promociones confirmados</span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="wordmark" href="#inicio" aria-label="Motopartes Los Enanos, inicio">
+        <span class="wordmark-symbol" aria-hidden="true">M</span>
+        <span class="wordmark-text"><small>MOTOPARTES</small><strong>LOS ENANOS</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#promociones">Piezas destacadas</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#garaje">El garaje</a>
+      </nav>
+      <a class="header-cta" href="#promociones">Explorar piezas <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> EL GARAJE DE LAS PIEZAS</p>
+          <h1 id="hero-title">Piezas para <span>seguir rodando.</span></h1>
+          <p class="hero-lead">Repuestos y accesorios para motocicletas.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#promociones">Ver piezas destacadas <span aria-hidden="true">↗</span></a>
+            <a class="button button-text" href="#categorias">Explorar categorías <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-footnote">Portada en desarrollo · Catálogo y contacto aún por confirmar</p>
+        </div>
+        <div class="hero-emblem">
+          <div class="emblem-glow" aria-hidden="true"></div>
+          <div class="emblem-float">
+            <img src="assets/logo-transparente.png" width="1536" height="1024" fetchpriority="high" alt="Logo Motopartes Los Enanos con un mono de gorra y gafas y letras multicolor">
+          </div>
+          <div class="emblem-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="hero-bottom wrap"><span>IDENTIDAD CON CARÁCTER</span><span class="hero-bottom-line" aria-hidden="true"></span><span>DESLIZA PARA CONOCER LAS PIEZAS</span></div>
+    </section>
+
+    <section class="promotions" id="promociones" aria-labelledby="promotions-title" aria-roledescription="carrusel">
+      <div class="wrap">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> BAJO LOS REFLECTORES</p>
+            <h2 id="promotions-title">Piezas <em>destacadas.</em></h2>
+          </div>
+          <p class="section-intro">Tres referencias reales para probar la presentación. Las fotografías son ilustrativas y estos artículos no representan inventario ni promociones de Los Enanos.</p>
+        </div>
+        <div class="carousel-toolbar">
+          <p class="carousel-count" id="carousel-count" aria-live="polite" aria-atomic="true"><span id="current-slide">01</span> <span>/ 03</span></p>
+          <div class="carousel-buttons" hidden>
+            <button id="carousel-toggle" class="rotation-toggle" type="button" aria-label="Pausar rotación automática">Pausar</button>
+            <button id="carousel-prev" type="button" aria-label="Pieza anterior" aria-controls="promo-track">←</button>
+            <button id="carousel-next" type="button" aria-label="Pieza siguiente" aria-controls="promo-track">→</button>
+          </div>
+        </div>
+        <div class="promo-track" id="promo-track" role="group" aria-label="Tarjetas de piezas destacadas" aria-describedby="carousel-hint" tabindex="0">
+          <article class="promo-card" id="promo-frenos" role="group" aria-roledescription="diapositiva" aria-label="1 de 3: Disco Brembo Serie Oro">
+            <div class="promo-photo"><img src="assets/pieza-frenos-recorte.webp" width="1254" height="1254" alt="Ilustración recortada de un disco y pastillas de freno sobre el mostrador; no muestra el producto exacto de Brembo" loading="eager" fetchpriority="high"><span class="photo-disclaimer">IMAGEN ILUSTRATIVA</span></div>
+            <div class="promo-copy"><span class="promo-type">01 / FRENOS · BREMBO</span><h3>Disco flotante Serie Oro</h3><p>Banda de frenado de acero inoxidable y campana de aluminio anodizado. La referencia exacta debe elegirse según la motocicleta.</p><span class="concept-tag">ARTÍCULO DE PRUEBA · SIN VENTA</span><a class="source-link" href="https://www.brembo.com/en/solutions/for-your-bike/serie-oro-floating-disc" target="_blank" rel="noopener noreferrer">Ver ficha de Brembo <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="promo-card" id="promo-transmision" role="group" aria-roledescription="diapositiva" aria-label="2 de 3: Kit D.I.D DKK-003">
+            <div class="promo-photo"><img src="assets/pieza-transmision-recorte.webp" width="1536" height="1024" alt="Ilustración recortada de cadena y piñones sobre el mostrador; no muestra el kit exacto de D.I.D" loading="lazy"><span class="photo-disclaimer">IMAGEN ILUSTRATIVA</span></div>
+            <div class="promo-copy"><span class="promo-type">02 / TRANSMISIÓN · D.I.D</span><h3>Kit de cadena DKK-003</h3><p>Incluye cadena 520VX3 de 108 eslabones y piñones JT. D.I.D lo referencia para Kawasaki ZX-6R Ninja ZX636 de 2003–2004.</p><span class="concept-tag">ARTÍCULO DE PRUEBA · SIN VENTA</span><a class="source-link" href="https://www.didchain.com/collections/chainkits/products/dkk-003-chain-kit" target="_blank" rel="noopener noreferrer">Ver ficha de D.I.D <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="promo-card" id="promo-iluminacion" role="group" aria-roledescription="diapositiva" aria-label="3 de 3: Faro DENALI D14 Destroyer">
+            <div class="promo-photo"><img src="assets/pieza-iluminacion-recorte.webp" width="1254" height="1254" alt="Ilustración recortada de un faro LED sobre el mostrador; no muestra el DENALI D14 exacto" loading="lazy"><span class="photo-disclaimer">IMAGEN ILUSTRATIVA</span></div>
+            <div class="promo-copy"><span class="promo-type">03 / ILUMINACIÓN · DENALI</span><h3>Faro LED D14 Destroyer</h3><p>Módulo redondo de 6,75 pulgadas; código DNL.D14.050. El montaje y la compatibilidad deben verificarse para cada moto.</p><span class="concept-tag">ARTÍCULO DE PRUEBA · SIN VENTA</span><a class="source-link" href="https://denalielectronics.com/es/products/d-14-destroyer-dot-sae-modular-headlight-single" target="_blank" rel="noopener noreferrer">Ver ficha de DENALI <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <p class="carousel-hint" id="carousel-hint">Con movimiento permitido, las piezas avanzan mientras el carrusel está visible. Puedes pausarlo, deslizar las tarjetas, usar los controles o las flechas del teclado.</p>
+      </div>
+    </section>
+
+    <section class="categories wrap" id="categorias" aria-labelledby="categories-title">
+      <div class="section-header">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> ENCUENTRA TU CAMINO</p><h2 id="categories-title">Cada pieza tiene <em>su lugar.</em></h2></div>
+        <p class="section-intro">Una vista de las categorías que podría reunir la tienda. Las familias definitivas se ajustarán al inventario real.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#promo-frenos"><span class="category-number">01</span><span class="category-art" aria-hidden="true">◎</span><strong>Frenos</strong><span>Conoce la muestra <b aria-hidden="true">↗</b></span></a>
+        <a class="category-card" href="#promo-transmision"><span class="category-number">02</span><span class="category-art" aria-hidden="true">⛓</span><strong>Transmisión</strong><span>Conoce la muestra <b aria-hidden="true">↗</b></span></a>
+        <a class="category-card" href="#promo-iluminacion"><span class="category-number">03</span><span class="category-art" aria-hidden="true">✦</span><strong>Iluminación</strong><span>Conoce la muestra <b aria-hidden="true">↗</b></span></a>
+      </div>
+    </section>
+
+    <section class="garage-story" id="garaje" aria-labelledby="garage-title">
+      <div class="wrap garage-story-inner"><span class="story-rule" aria-hidden="true"></span><div><p class="eyebrow">NUESTRA ESENCIA</p><h2 id="garage-title">Del garaje <em>a tu ruta.</em></h2><p>Esta portada presenta el carácter de Motopartes Los Enanos. Los productos, la compatibilidad y los canales de atención se incorporarán cuando el negocio confirme la información.</p></div><span class="story-asterisk" aria-hidden="true">✳</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-inner"><span class="footer-brand">MOTOPARTES <strong>LOS ENANOS</strong></span><span>Vista previa · Referencias de fabricantes, sin inventario confirmado</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+</body>
+</html>
